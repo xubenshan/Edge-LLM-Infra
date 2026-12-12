@@ -1,0 +1,26 @@
+# Local builds and installed libraries
+build/
+install/
+!/docker/build/
+!/docker/build/install/
+/docker/build/install/eventpp/eventpp-master/
+/docker/build/install/simdjson/simdjson-master/
+/main
+*.o
+*.a
+*.so
+*.so.*
+*.log
+
+# The build scripts use the archives in docker/build/install/.
+/thirds/simdjson-3.13.0.tar.gz
+
+# Python, editors and local settings
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+.env
+.env.local
