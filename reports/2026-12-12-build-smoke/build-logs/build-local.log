@@ -1,0 +1,66 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/Edge-LLM-Infra/build/deps/eventpp-master/build
+-- Install configuration: "Release"
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/hetereventqueue.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/eventmaker.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/argumentadapter.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/anyid.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/orderedqueuelist.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/conditionalremover.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/eventutil.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/anydata.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/counterremover.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/scopedremover.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/utilities/conditionalfunctor.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/hetercallbacklist.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/eventdispatcher.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/callbacklist.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/eventpolicies.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/eventqueue.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/hetereventdispatcher.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/internal
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/internal/eventpolicies_i.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/internal/hetercallbacklist_i.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/internal/eventqueue_i.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/internal/typeutil_i.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/mixins
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/mixins/mixinfilter.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/eventpp/mixins/mixinheterfilter.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/eventpp/eventppTargets.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/eventpp/eventppConfig.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/eventpp/eventppConfigVersion.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/share/eventpp/readme.md
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/share/eventpp/license
+-- Adding -Og to compile flag
+-- Building only the library. Advanced users and contributors may want to turn SIMDJSON_DEVELOPER_MODE to ON, e.g., via -D SIMDJSON_DEVELOPER_MODE=ON.
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/Edge-LLM-Infra/build/deps/simdjson-master/build
+[100%] Built target simdjson
+-- Install configuration: "Release"
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/include/simdjson.h
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/libsimdjson.a
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/simdjson/simdjson-config.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/simdjson/simdjson-config-version.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/simdjson/simdjsonTargets.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/cmake/simdjson/simdjsonTargets-release.cmake
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/install/lib/pkgconfig/simdjson.pc
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/Edge-LLM-Infra/infra-controller/build
+[100%] Built target stackflow
+-- Install configuration: ""
+-- Up-to-date: $HOME/jianli/Edge-LLM-Infra/infra-controller/../install/lib/libstackflow.a
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/Edge-LLM-Infra/unit-manager/build
+[100%] Built target unit_manager
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/Edge-LLM-Infra/node/test/build
+[100%] Built target test
+Build complete: unit-manager/build/unit_manager and node/test/build/test

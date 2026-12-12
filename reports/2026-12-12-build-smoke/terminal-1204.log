@@ -1,0 +1,28 @@
+[ 60%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/TcpServer.cc.o
+[ 65%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/util.cc.o
+[ 69%] Building CXX object CMakeFiles/unit_manager.dir/src/config.cpp.o
+[ 73%] Building CXX object CMakeFiles/unit_manager.dir/src/main.cpp.o
+[ 78%] Building CXX object CMakeFiles/unit_manager.dir/src/remote_action.cpp.o
+[ 82%] Building CXX object CMakeFiles/unit_manager.dir/src/remote_server.cpp.o
+[ 86%] Building CXX object CMakeFiles/unit_manager.dir/src/tcp_comm.cpp.o
+[ 91%] Building CXX object CMakeFiles/unit_manager.dir/src/unit_data.cpp.o
+[ 95%] Building CXX object CMakeFiles/unit_manager.dir/src/zmq_bus.cpp.o
+[100%] Linking CXX executable unit_manager
+[100%] Built target unit_manager
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/jianli/Edge-LLM-Infra/node/test/build
+[ 50%] Building CXX object CMakeFiles/test.dir/src/main.cpp.o
+[100%] Linking CXX executable test
+[100%] Built target test
+Build complete: unit-manager/build/unit_manager and node/test/build/test
+Running as unit: edge-infra-manager.service; invocation ID: [redacted]
+Running as unit: edge-infra-test.service; invocation ID: [redacted]
+active
+active
+{"created": 1796369910, "data": "None", "error": {"code": 0, "message": ""}, "object": "None", "request_id": "smoke-setup", "work_id": "llm.0"}
+{"created": 1796369910, "data": {"delta": "infra 链路验证", "finish": false, "index": 0}, "error": {"code": 0, "message": ""}, "object": "llm.utf-8.stream", "request_id": "smoke-inference", "work_id": "llm.0"}
+{"created": 1796369910, "data": {"delta": "hello", "finish": false, "index": 1}, "error": {"code": 0, "message": ""}, "object": "llm.utf-8.stream", "request_id": "smoke-inference", "work_id": "llm.0"}
+{"created": 1796369910, "data": {"delta": "", "finish": true, "index": 2}, "error": {"code": 0, "message": ""}, "object": "llm.utf-8.stream", "request_id": "smoke-inference", "work_id": "llm.0"}
+{"created": 1796369910, "data": "None", "error": {"code": 0, "message": ""}, "object": "None", "request_id": "smoke-exit", "work_id": "llm.0"}
+PASS: setup, streaming inference, exit

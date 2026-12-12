@@ -1,0 +1,12 @@
+#!/bin/bash
+set -euxo pipefail
+cd "$(dirname "$0")/.."
+R=$PWD
+mkdir -m700 -p ipc
+cd copies/edge
+sed -i -e 's/10001/19121/g' -e "s|/tmp/llm|$R/ipc|g" unit-manager/master_config.json
+sed -i "s|/tmp/llm|$R/ipc|g" node/test/src/main.cpp unit-manager/src/main.cpp
+sed -i "s|/tmp/rpc\\.|$R/ipc/rpc.|g" hybrid-comm/include/pzmq.hpp
+sed -i 's/listenAddr(listenport)/listenAddr(listenport, true)/' unit-manager/src/tcp_comm.cpp
+cp -a . ../edge-sandbox
+CXXFLAGS="-O1 -g -fno-omit-frame-pointer" JOBS=3 bash scripts/build-local.sh

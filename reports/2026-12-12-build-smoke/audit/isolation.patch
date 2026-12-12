@@ -1,0 +1,61 @@
+diff --git a/hybrid-comm/include/pzmq.hpp b/hybrid-comm/include/pzmq.hpp
+index 7c83fa7..ffd154a 100644
+--- a/hybrid-comm/include/pzmq.hpp
++++ b/hybrid-comm/include/pzmq.hpp
+@@ -32,5 +32,5 @@ namespace StackFlows
+     public:
+         const int rpc_url_head_length = 6;
+-        std::string rpc_url_head_ = "ipc:///tmp/rpc.";
++        std::string rpc_url_head_ = "ipc://$HOME/interview-audit-1212/ipc/rpc.";
+         void *zmq_ctx_;
+         void *zmq_socket_;
+diff --git a/node/test/src/main.cpp b/node/test/src/main.cpp
+index 113fc5f..85a30dd 100644
+--- a/node/test/src/main.cpp
++++ b/node/test/src/main.cpp
+@@ -318,5 +318,5 @@ int main(int argc, char *argv[])
+     signal(SIGTERM, __sigint);
+     signal(SIGINT, __sigint);
+-    mkdir("/tmp/llm", 0777);
++    mkdir("$HOME/interview-audit-1212/ipc", 0777);
+     llm_llm llm;
+     while (!main_exit_flage)
+diff --git a/unit-manager/master_config.json b/unit-manager/master_config.json
+index 0461c38..3810af7 100644
+--- a/unit-manager/master_config.json
++++ b/unit-manager/master_config.json
+@@ -1,8 +1,8 @@
+ {
+-    "config_tcp_server": 10001,
++    "config_tcp_server": 19121,
+     "config_zmq_min_port": 5010,
+     "config_zmq_max_port": 5555,
+-    "config_zmq_s_format": "ipc:///tmp/llm/%i.sock",
+-    "config_zmq_c_format": "ipc:///tmp/llm/%i.sock"
++    "config_zmq_s_format": "ipc://$HOME/interview-audit-1212/ipc/%i.sock",
++    "config_zmq_c_format": "ipc://$HOME/interview-audit-1212/ipc/%i.sock"
+ 
+ }
+\ No newline at end of file
+diff --git a/unit-manager/src/main.cpp b/unit-manager/src/main.cpp
+index 83c0d5d..3733ad4 100644
+--- a/unit-manager/src/main.cpp
++++ b/unit-manager/src/main.cpp
+@@ -65,5 +65,5 @@ int main(int argc, char *argv[])
+     signal(SIGTERM, __sigint);
+     signal(SIGINT, __sigint);
+-    mkdir("/tmp/llm", 0777);
++    mkdir("$HOME/interview-audit-1212/ipc", 0777);
+     if (pthread_spin_init(&key_sql_lock, PTHREAD_PROCESS_PRIVATE) != 0)
+     {
+diff --git a/unit-manager/src/tcp_comm.cpp b/unit-manager/src/tcp_comm.cpp
+index ade46fc..32df0b7 100644
+--- a/unit-manager/src/tcp_comm.cpp
++++ b/unit-manager/src/tcp_comm.cpp
+@@ -86,5 +86,5 @@ void tcp_work()
+     int listenport = 0;
+     SAFE_READING(listenport, int, "config_tcp_server");
+-    network::InetAddress listenAddr(listenport);
++    network::InetAddress listenAddr(listenport, true);
+     server = std::make_unique<network::TcpServer>(&loop, listenAddr, "ZMQBridge");
+ 

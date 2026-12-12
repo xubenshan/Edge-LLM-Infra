@@ -1,0 +1,65 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20261212 13:54:27.175082 1330176 EventLoop.cc:48] EventLoop created [address] in thread 0
+I20261212 13:54:27.175273 1330176 Poller.cc:101] fd = 4 events = 1 index = -1
+Loaded config: "$HOME/interview-audit-1212/copies/edge/unit-manager/master_config.json"
+I20261212 13:54:27.176849 1330180 EventLoop.cc:48] EventLoop created [address] in thread -40
+I20261212 13:54:27.176889 1330180 Poller.cc:101] fd = 15 events = 1 index = -1
+I20261212 13:54:27.176911 1330180 EventLoop.cc:76] EventLoop [address] start looping
+I20261212 13:54:27.177218 1330181 EventLoop.cc:48] EventLoop created [address] in thread -40
+I20261212 13:54:27.177230 1330181 Poller.cc:101] fd = 17 events = 1 index = -1
+I20261212 13:54:27.177240 1330181 EventLoop.cc:76] EventLoop [address] start looping
+I20261212 13:54:27.177418 1330176 Poller.cc:101] fd = 12 events = 1 index = -1
+I20261212 13:54:27.177431 1330176 EventLoop.cc:76] EventLoop [address] start looping
+I20261212 13:54:28.351176 1330176 Poller.cc:57] 1 events happened
+I20261212 13:54:28.351236 1330176 TcpServer.cc:68] TcpServer::newConnection [ZMQBridge] - new connection [ZMQBridge-127.0.0.1:19121#1] from 127.0.0.1:52124
+I20261212 13:54:28.351251 1330176 TcpConnection.cc:45] TcpConnection::ctor[ZMQBridge-127.0.0.1:19121#1] at [address] fd=18
+I20261212 13:54:28.351307 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.351321 1330180 Poller.cc:101] fd = 18 events = 1 index = -1
+I20261212 13:54:28.351775 1330180 Poller.cc:57] 1 events happened
+on_data:{"request_id": "smoke-setup", "work_id": "llm", "action": "setup", "object": "llm.setup", "data": {"model": "test", "response_format": "llm.utf-8.stream", "input": "llm.utf-8.stream", "enoutput": true}}
+[I][               unit_action_match][ 223]: json format :{"request_id": "smoke-setup", "work_id": "llm", "action": "setup", "object": "llm.setup", "data": {"model": "test", "response_format": "llm.utf-8.stream", "input": "llm.utf-8.stream", "enoutput": true}}
+[W][          zmq_bus_publisher_push][  73]: zmq_bus_publisher_push json_str:{"action":"__sync__"}
+[W][          zmq_bus_publisher_push][  85]: zmq_bus_publisher_push work_id:llm.0
+zmq_bus_com::send_data : send:{"created":1797054868,"data":"None","error":{"code":0,"message":""},"object":"None","request_id":"smoke-setup","work_id":"llm.0"}
+
+I20261212 13:54:28.362588 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.363106 1330180 Poller.cc:57] 1 events happened
+on_data:{"request_id": "smoke-inference", "work_id": "llm.0", "action": "inference", "object": "llm.utf-8.stream", "data": {"delta": "infra 链路验证", "index": 0, "finish": true}}
+[I][               unit_action_match][ 223]: json format :{"request_id": "smoke-inference", "work_id": "llm.0", "action": "inference", "object": "llm.utf-8.stream", "data": {"delta": "infra 链路验证", "index": 0, "finish": true}}
+[W][          zmq_bus_publisher_push][  73]: zmq_bus_publisher_push json_str:{"zmq_com":"ipc://$HOME/interview-audit-1212/ipc/8000.sock","request_id": "smoke-inference", "work_id": "llm.0", "action": "inference", "object": "llm.utf-8.stream", "data": {"delta": "infra 链路验证", "index": 0, "finish": true}}
+[W][          zmq_bus_publisher_push][  85]: zmq_bus_publisher_push work_id:llm.0
+zmq_bus_com::send_data : send:{"created":1797054868,"data":{"delta":"infra 链路验证","finish":false,"index":0},"error":{"code":0,"message":""},"object":"llm.utf-8.stream","request_id":"smoke-inference","work_id":"llm.0"}
+
+zmq_bus_com::send_data : send:{"created":1797054868,"data":{"delta":"hello","finish":false,"index":1},"error":{"code":0,"message":""},"object":"llm.utf-8.stream","request_id":"smoke-inference","work_id":"llm.0"}
+
+zmq_bus_com::send_data : send:{"created":1797054868,"data":{"delta":"","finish":true,"index":2},"error":{"code":0,"message":""},"object":"llm.utf-8.stream","request_id":"smoke-inference","work_id":"llm.0"}
+
+I20261212 13:54:28.363938 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.404867 1330180 Poller.cc:57] 1 events happened
+on_data:{"request_id": "smoke-exit", "work_id": "llm.0", "action": "exit"}
+[I][               unit_action_match][ 223]: json format :{"request_id": "smoke-exit", "work_id": "llm.0", "action": "exit"}
+zmq_bus_com::send_data : send:{"created":1797054868,"data":"None","error":{"code":0,"message":""},"object":"None","request_id":"smoke-exit","work_id":"llm.0"}
+
+I20261212 13:54:28.411024 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.411703 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.411722 1330180 TcpConnection.cc:305] fd = 18 state = kConnected
+I20261212 13:54:28.411725 1330180 Poller.cc:101] fd = 18 events = 0 index = 1
+I20261212 13:54:28.412962 1330176 Poller.cc:57] 1 events happened
+I20261212 13:54:28.412981 1330176 TcpServer.cc:91] TcpServer::removeConnectionInLoop [ZMQBridge] - connection ZMQBridge-127.0.0.1:19121#1
+I20261212 13:54:28.413148 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.413158 1330180 Poller.cc:145] fd = 18
+llm_sys will be exit!
+I20261212 13:54:28.418170 1330176 TcpServer.cc:32] TcpServer::~TcpServer [ZMQBridge] destructing
+I20261212 13:54:28.418452 1330180 Poller.cc:57] 1 events happened
+I20261212 13:54:28.418556 1330180 EventLoop.cc:94] EventLoop [address] stop looping
+I20261212 13:54:28.418565 1330180 Poller.cc:101] fd = 15 events = 0 index = 1
+I20261212 13:54:28.418571 1330180 Poller.cc:145] fd = 15
+I20261212 13:54:28.418949 1330181 Poller.cc:57] 1 events happened
+I20261212 13:54:28.418964 1330181 EventLoop.cc:94] EventLoop [address] stop looping
+I20261212 13:54:28.418967 1330181 Poller.cc:101] fd = 17 events = 0 index = 1
+I20261212 13:54:28.418972 1330181 Poller.cc:145] fd = 17
+I20261212 13:54:28.419085 1330176 Poller.cc:101] fd = 12 events = 0 index = 1
+I20261212 13:54:28.419095 1330176 Poller.cc:145] fd = 12
+I20261212 13:54:28.420018 1330176 EventLoop.cc:94] EventLoop [address] stop looping
+I20261212 13:54:28.420028 1330176 Poller.cc:101] fd = 4 events = 0 index = 1
+I20261212 13:54:28.420033 1330176 Poller.cc:145] fd = 4

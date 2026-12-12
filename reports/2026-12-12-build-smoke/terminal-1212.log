@@ -1,0 +1,6 @@
+{"created": 1797062583, "data": "None", "error": {"code": 0, "message": ""}, "object": "None", "request_id": "smoke-setup", "work_id": "llm.11"}
+{"created": 1797062583, "data": {"delta": "infra 链路验证", "finish": false, "index": 0}, "error": {"code": 0, "message": ""}, "object": "llm.utf-8.stream", "request_id": "smoke-inference", "work_id": "llm.11"}
+{"created": 1797062583, "data": {"delta": "hello", "finish": false, "index": 1}, "error": {"code": 0, "message": ""}, "object": "llm.utf-8.stream", "request_id": "smoke-inference", "work_id": "llm.11"}
+{"created": 1797062583, "data": {"delta": "", "finish": true, "index": 2}, "error": {"code": 0, "message": ""}, "object": "llm.utf-8.stream", "request_id": "smoke-inference", "work_id": "llm.11"}
+{"created": 1797062583, "data": "None", "error": {"code": 0, "message": ""}, "object": "None", "request_id": "smoke-exit", "work_id": "llm.11"}
+PASS: setup, streaming inference, exit

@@ -1,0 +1,5 @@
+[I][                           setup][  78]: StackFlow::setup raw zmq_url:ipc://$HOME/interview-audit-1212/ipc/8000.sock raw:{"request_id": "smoke-setup", "work_id": "llm", "action": "setup", "object": "llm.setup", "data": {"model": "test", "response_format": "llm.utf-8.stream", "input": "llm.utf-8.stream", "enoutput": true}}
+[I][               sys_register_unit][ 211]: work_id_number:0, out_port:ipc://$HOME/interview-audit-1212/ipc/5010.sock.llm.output_url, inference_port:ipc://$HOME/interview-audit-1212/ipc/5011.sock.llm.inference_url 
+[I][                            exit][ 110]: StackFlow::exit raw
+llm_channel_obj 析构
+[I][                sys_release_unit][ 234]: release work_id llm.0 success

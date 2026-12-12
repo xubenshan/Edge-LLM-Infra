@@ -1,0 +1,183 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/interview-audit-1212/copies/edge/build/deps/eventpp-master/build
+-- Install configuration: "Release"
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/hetereventqueue.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/eventmaker.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/argumentadapter.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/anyid.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/orderedqueuelist.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/conditionalremover.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/eventutil.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/anydata.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/counterremover.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/scopedremover.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/utilities/conditionalfunctor.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/hetercallbacklist.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/eventdispatcher.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/callbacklist.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/eventpolicies.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/eventqueue.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/hetereventdispatcher.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/internal
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/internal/eventpolicies_i.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/internal/hetercallbacklist_i.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/internal/eventqueue_i.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/internal/typeutil_i.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/mixins
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/mixins/mixinfilter.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/eventpp/mixins/mixinheterfilter.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/eventpp/eventppTargets.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/eventpp/eventppConfig.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/eventpp/eventppConfigVersion.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/share/eventpp/readme.md
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/share/eventpp/license
+-- The CXX compiler identification is GNU 13.3.0
+-- The C compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Looking for fork
+-- Looking for fork - found
+-- Looking for wait
+-- Looking for wait - found
+-- Adding -Og to compile flag
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Building only the library. Advanced users and contributors may want to turn SIMDJSON_DEVELOPER_MODE to ON, e.g., via -D SIMDJSON_DEVELOPER_MODE=ON.
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/interview-audit-1212/copies/edge/build/deps/simdjson-master/build
+[ 50%] Building CXX object CMakeFiles/simdjson.dir/src/simdjson.cpp.o
+[100%] Linking CXX static library libsimdjson.a
+[100%] Built target simdjson
+-- Install configuration: "Release"
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/include/simdjson.h
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/libsimdjson.a
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/simdjson/simdjson-config.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/simdjson/simdjson-config-version.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/simdjson/simdjsonTargets.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/cmake/simdjson/simdjsonTargets-release.cmake
+-- Installing: $HOME/interview-audit-1212/copies/edge/install/lib/pkgconfig/simdjson.pc
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/interview-audit-1212/copies/edge/infra-controller/build
+[ 60%] Building CXX object CMakeFiles/stackflow.dir$HOME/interview-audit-1212/copies/edge/hybrid-comm/src/pzmq_data.cpp.o
+[ 60%] Building CXX object CMakeFiles/stackflow.dir/src/StackFlow.cpp.o
+[ 60%] Building CXX object CMakeFiles/stackflow.dir/src/StackFlowUtil.cpp.o
+[ 80%] Building CXX object CMakeFiles/stackflow.dir/src/channel.cpp.o
+$HOME/interview-audit-1212/copies/edge/infra-controller/src/StackFlow.cpp: In member function ‘std::string StackFlows::StackFlow::sys_sql_select(const std::string&)’:
+$HOME/interview-audit-1212/copies/edge/infra-controller/src/StackFlow.cpp:240:1: warning: no return statement in function returning non-void [-Wreturn-type]
+  240 | }
+      | ^
+[100%] Linking CXX static library libstackflow.a
+[100%] Built target stackflow
+-- Install configuration: ""
+-- Installing: $HOME/interview-audit-1212/copies/edge/infra-controller/../install/lib/libstackflow.a
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/interview-audit-1212/copies/edge/unit-manager/build
+[  4%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/Acceptor.cc.o
+[ 13%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/Buffer.cc.o
+[ 13%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/Channel.cc.o
+[ 17%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/Connector.cc.o
+[ 21%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/EventLoop.cc.o
+[ 26%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/EventLoopThread.cc.o
+[ 30%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/EventLoopThreadPool.cc.o
+[ 34%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/InetAddress.cc.o
+[ 39%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/Poller.cc.o
+[ 43%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/Socket.cc.o
+[ 47%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/SocketsOps.cc.o
+[ 52%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/TcpClient.cc.o
+[ 56%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/TcpConnection.cc.o
+[ 60%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/TcpServer.cc.o
+[ 65%] Building CXX object CMakeFiles/unit_manager.dir$HOME/interview-audit-1212/copies/edge/network/src/util.cc.o
+[ 69%] Building CXX object CMakeFiles/unit_manager.dir/src/config.cpp.o
+[ 73%] Building CXX object CMakeFiles/unit_manager.dir/src/main.cpp.o
+[ 78%] Building CXX object CMakeFiles/unit_manager.dir/src/remote_action.cpp.o
+[ 82%] Building CXX object CMakeFiles/unit_manager.dir/src/remote_server.cpp.o
+[ 86%] Building CXX object CMakeFiles/unit_manager.dir/src/tcp_comm.cpp.o
+[ 91%] Building CXX object CMakeFiles/unit_manager.dir/src/unit_data.cpp.o
+[ 95%] Building CXX object CMakeFiles/unit_manager.dir/src/zmq_bus.cpp.o
+In file included from /usr/include/stdio.h:980,
+                 from $HOME/interview-audit-1212/copies/edge/unit-manager/../hybrid-comm/include/libzmq/zmq.h:32,
+                 from $HOME/interview-audit-1212/copies/edge/unit-manager/../hybrid-comm/include/pzmq.hpp:7,
+                 from $HOME/interview-audit-1212/copies/edge/unit-manager/include/zmq_bus.h:8,
+                 from $HOME/interview-audit-1212/copies/edge/unit-manager/src/zmq_bus.cpp:7:
+In function ‘int sprintf(char*, const char*, ...)’,
+    inlined from ‘void zmq_bus_com::work(const std::string&, int)’ at $HOME/interview-audit-1212/copies/edge/unit-manager/src/zmq_bus.cpp:37:12:
+/usr/include/aarch64-linux-gnu/bits/stdio2.h:30:34: warning: null destination pointer [-Wformat-overflow=]
+   30 |   return __builtin___sprintf_chk (__s, __USE_FORTIFY_LEVEL - 1,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   31 |                                   __glibc_objsize (__s), __fmt,
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |                                   __va_arg_pack ());
+      |                                   ~~~~~~~~~~~~~~~~~
+[100%] Linking CXX executable unit_manager
+[100%] Built target unit_manager
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: $HOME/interview-audit-1212/copies/edge/node/test/build
+[ 50%] Building CXX object CMakeFiles/test.dir/src/main.cpp.o
+[100%] Linking CXX executable test
+[100%] Built target test
+Build complete: unit-manager/build/unit_manager and node/test/build/test

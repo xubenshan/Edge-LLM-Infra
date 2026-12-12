@@ -1,0 +1,7 @@
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/edge-llm-check.[redacted]/node/test/build
+[ 50%] Building CXX object CMakeFiles/test.dir/src/main.cpp.o
+[100%] Linking CXX executable test
+[100%] Built target test
+Build complete: unit-manager/build/unit_manager and node/test/build/test

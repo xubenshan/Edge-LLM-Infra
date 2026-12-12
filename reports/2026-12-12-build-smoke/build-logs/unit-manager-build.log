@@ -1,0 +1,18 @@
+[  4%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/EventLoopThread.cc.o
+[  8%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/Poller.cc.o
+[ 17%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/Socket.cc.o
+[ 17%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/EventLoopThreadPool.cc.o
+[ 21%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/SocketsOps.cc.o
+[ 26%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/TcpClient.cc.o
+[ 30%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/TcpConnection.cc.o
+[ 34%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/TcpServer.cc.o
+[ 39%] Building CXX object CMakeFiles/unit_manager.dir$HOME/jianli/Edge-LLM-Infra/network/src/util.cc.o
+[ 43%] Building CXX object CMakeFiles/unit_manager.dir/src/config.cpp.o
+[ 47%] Building CXX object CMakeFiles/unit_manager.dir/src/main.cpp.o
+[ 52%] Building CXX object CMakeFiles/unit_manager.dir/src/remote_action.cpp.o
+[ 56%] Building CXX object CMakeFiles/unit_manager.dir/src/remote_server.cpp.o
+[ 60%] Building CXX object CMakeFiles/unit_manager.dir/src/tcp_comm.cpp.o
+[ 65%] Building CXX object CMakeFiles/unit_manager.dir/src/unit_data.cpp.o
+[ 69%] Building CXX object CMakeFiles/unit_manager.dir/src/zmq_bus.cpp.o
+[ 73%] Linking CXX executable unit_manager
+[100%] Built target unit_manager

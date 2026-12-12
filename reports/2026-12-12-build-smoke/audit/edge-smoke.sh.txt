@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/.."
+d=raw/edge/smoke
+mkdir -p "$d"
+timeout -k2 25 stdbuf -oL -eL copies/edge/unit-manager/build/unit_manager >"$d/gateway.log" 2>&1 & gw=$!
+sleep .5
+timeout -k2 25 stdbuf -oL -eL copies/edge/node/test/build/test >"$d/node.log" 2>&1 & node=$!
+trap 'kill -TERM "$node" "$gw" || :; wait || :' EXIT
+sleep .6
+ss -lntp | grep 19121
+timeout -k1 12 python3 copies/edge/sample/smoke_test.py --port 19121
